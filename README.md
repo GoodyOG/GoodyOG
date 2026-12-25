@@ -2,7 +2,7 @@
 
 **AI & Cloud Infrastructure Engineer** — I build AI agents, automation, and the cloud/VPS infrastructure they run on.
 
-Based in Nigeria, working remotely. BSc Computer Science, Abia State University (Second Class Upper). NYSC completed November 2026.
+Based in Nigeria, working remotely.
 
 ## What I build
 
